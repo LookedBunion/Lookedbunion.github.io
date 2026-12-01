@@ -1,15 +1,270 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Harrison's Webpage'</title>
-  <meta name="viewport" content="width=device-width,initial-scale=1" >
-  <link href="styles.css" rel="stylesheet">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harrison Blizzard</title>
+<meta name="description" content="Harrison Blizzard - small first website for myself">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <h1>Hello World!</h1>
+
+<!-- nav bar -->
+<header class="topnav">
+  <div class="wrap topnav-inner">
+    <a href="#top" class="topnav-name">Harrison Blizzard</a>
+    <nav aria-label="Sections">
+      <a href="#resume">Resume</a>
+      <a href="#labs">My Labs</a>
+      <a href="#activities">Activities</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- intro -->
+  <section class="band hero-band">
+    <div class="wrap hero">
+      <div class="hero-text">
+        <div class="name-row">
+          <div class="headshot photo-img">
+            <img src="assets/photos/headshot.png" alt="Me"
+                 onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+          </div>
+          <h1>Harrison Blizzard</h1>
+        </div>
+        <p class="lede">Thanks for visiting my website, my name is Harrison Blizzard and I am a Freshman at Gonzaga University studying Cybersecurity. I like dealing with anything tech and traveling the world. </p>
+
+        <dl class="hero-facts">
+          <div><dt>Focus</dt><dd>Networking, firewalls, VPNs</dd></div>
+          <div><dt>Studying</dt><dd>Cybersecurity, Gonzaga University</dd></div>
+          <div><dt>Currently Employed</dt><dd>Workstudy for Gonzaga ITS Infrastructure</dd></div>
+        </dl>
+
+        <div class="hero-actions">
+          <a href="#resume" class="btn btn-primary">View resume</a>
+          <a href="#labs" class="btn">Check out my labs</a>
+        </div>
+      </div>
+
+      <div class="photo-collage">
+        <figure class="photo photo-a">
+          <div class="photo-img">
+            <img src="assets/photos/photo-1.jpg" alt="Driving a boat"
+                 onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+          </div>
+          <figcaption>Driving a boat around the Great Barrier Reef</figcaption>
+        </figure>
+        <figure class="photo photo-b">
+          <div class="photo-img">
+            <img src="assets/photos/photo-2.jpg" alt=""
+                 onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+          </div>
+          <figcaption>The Kennel from above</figcaption>
+        </figure>
+        <figure class="photo photo-c">
+          <div class="photo-img">
+            <img src="assets/photos/photo-3.jpg" alt=""
+                 onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+          </div>
+          <figcaption>Caption for photo three</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- resume type info section -->
+  <section class="band" id="resume">
+    <div class="wrap">
+      <header class="section-head">
+        <h2>Experience</h2>
+        <p></p>
+      </header>
+
+      <!-- work experience -->
+      <div class="resume-row">
+        <p class="resume-label">Employment</p>
+        <div class="resume-entries">
+          <article class="entry">
+            <div class="entry-head">
+              <h3>Student Technology Assistant on the Infrastructure team at Gonzaga University</h3>
+              <span class="entry-date">Oct 2026 – Present</span>
+            </div>
+            <p class="entry-org">Gonzaga University | Spokane, Washington</p>
+            <ul>
+              <li>Start with an action verb, then what you did and the result. Add a number if you can.</li>
+              <li>A second accomplishment, such as a tool you set up or a process you improved.</li>
+              <li>A third point about scope: team size, number of users or devices, or systems you supported.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3>Groundskeeper</h3>
+              <span class="entry-date">Jun 2026 – Aug 2026</span>
+            </div>
+            <p class="entry-org">Oki Golf | Newcastle, Washington</p>
+            <ul>
+              <li>Main responsibility, phrased as an accomplishment.</li>
+              <li>A skill this role built that's relevant to where you're headed.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <!-- educations -->
+      <div class="resume-row">
+        <p class="resume-label">Education</p>
+        <div class="resume-entries">
+          <article class="entry">
+            <div class="entry-head">
+              <h3>Undergrad studying Cybersecurity</h3>
+              <span class="entry-date">Graduating Mar 2030</span>
+            </div>
+            <p class="entry-org">Gonzaga University | Spokane, Washington</p>
+            <ul>
+
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <!-- skills -->
+      <div class="resume-row">
+        <p class="resume-label">Skills</p>
+        <dl class="skills">
+          <div><dt>Networking</dt><dd>Subnetting, eBGP, OSPF, Link Aggrigation</dd></div>
+          <div><dt>Security</dt><dd>Next-Gen Firewalls, IpSec VPN, Certificates, URL Filtering </dd></div>
+          <div><dt>Platforms &amp; tools</dt><dd>Fortinet FortiGate, Palo Alto PAN-OS, FreeRadius, Docker</dd></div>
+          <div><dt>Systems</dt><dd>Windows, Linux, SSH, SOHO  </dd></div>
+        </dl>
+      </div>
+
+      <!-- certifications -->
+      <div class="resume-row">
+        <p class="resume-label">Certifications I'm Working Towards</p>
+        <ul class="certs">
+          <li><span class="cert-name">CCNA</span><span class="entry-date"></span></li>
+          <li><span class="cert-name">Security+</span><span class="entry-date"></span></li>
+          <li><span class="cert-name">AWS Practicioner </span><span class="entry-date"></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- lab portfolio -->
+  <section class="band band-alt" id="labs">
+    <div class="wrap">
+      <header class="section-head">
+        <h2>Hands-On Labs</h2>
+        <p>Networking and security labs I've written up. Click any lab to open a pdf viewer.</p>
+      </header>
+
+      <!-- labs are from the script -->
+      <div id="lab-groups"></div>
+    </div>
+  </section>
+
+  <!-- activities and hobbies -->
+  
+  <section class="band" id="activities">
+    <div class="wrap">
+      <header class="section-head">
+        <h2>My activities and hobbies</h2>
+        <p>Things I do in my free time.</p>
+      </header>
+
+      <div class="things">
+        <article class="thing">
+          <div class="thing-photo photo-img">
+            <img src="assets/photos/activity-1.jpg" alt=""
+                 onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+          </div>
+          <p class="thing-kind">Hobby</p>
+          <h3>Homelabbing</h3>
+          <p>I own multiple switches, routers and other networking equipment which I want to start self-hosting replacement services for me and my family.</p>
+          <p class="thing-meta"></p>
+        </article>
+
+        <article class="thing">
+          <div class="thing-photo photo-img">
+            <img src="assets/photos/activity-2.jpg" alt=""
+                 onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+          </div>
+          <p class="thing-kind">Competition Project</p>
+          <h3>Pathfinder</h3>
+          <p>Designed and created a handheld device with environmental sensors for survivability in places without internet or a phone.</p>
+          <p class="thing-meta">2026 <a href="#"></a></p>
+        </article>
+
+        <article class="thing">
+          <div class="thing-photo photo-img">
+            <img src="assets/photos/activity-3.jpg" alt=""
+                 onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+          </div>
+          <p class="thing-kind">Outgoing</p>
+          <h3>Skiing</h3>
+          <p>I love skiing and i try and go to the mountains every year.</p>
+          <p class="thing-meta"></p>
+        </article>
+
+        <article class="thing">
+          <div class="thing-photo photo-img">
+            <img src="assets/photos/activity-4.png" alt=""
+                 onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+          </div>
+          <p class="thing-kind">Game Development</p>
+          <h3>Unreal Engine 5</h3>
+          <p>Learning processes of blueprints, materials, level design and terrain design</p>
+          <p class="thing-meta">2026</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- current stuff -->
+  <!--
+  <section class="band">
+    <div class="wrap">
+      <header class="section-head">
+        <h2>Currently</h2>
+      </header>
+      <dl class="currently">
+        <div><dt>Watching</dt><dd>New Hunger games movie</dd></div>
+        <div><dt>Listening to</dt><dd>Stairway to heaven </dd></div>
+        <div><dt>Working toward</dt><dd>Finishing my first semester at gonzaga</dd></div>
+      </dl>
+    </div>
+  </section>
+-->
+</main>
+
+<!-- pdf viewer -->
+<div class="viewer-overlay" id="viewer-overlay">
+  <div class="viewer-panel" role="dialog" aria-modal="true" aria-label="Lab write-up viewer">
+    <div class="viewer-topbar">
+      <h2 id="viewer-title">Lab write-up</h2>
+      <div class="viewer-actions">
+        <a id="viewer-new-tab" href="#" target="_blank" rel="noopener">Open in new tab ↗</a>
+        <button class="viewer-close" id="viewer-close" aria-label="Close viewer">Close ✕</button>
+      </div>
+    </div>
+    <div class="viewer-body">
+      <iframe id="viewer-frame" title="PDF viewer"></iframe>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="assets/script.js"></script>
+
+</body>
+</html>
+
   <p>This is your space to practice, get creative, and build your own projects from scratch.</p>
 
   <script src="script.js"></script>
